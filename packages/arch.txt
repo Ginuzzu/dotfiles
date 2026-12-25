@@ -1,0 +1,16 @@
+hyprland
+hyprpaper
+waybar
+rofi-wayland
+kitty
+cava
+fastfetch
+hyprlock
+brightnessctl
+playerctl
+imagemagick
+git
+grim
+slurp
+wl-clipboard
+swaync

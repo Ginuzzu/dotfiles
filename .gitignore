@@ -1,0 +1,20 @@
+```gitignore
+# Локальное состояние
+/state/*
+
+# Резервные копии
+/backups/
+
+# Временные файлы редакторов
+*~
+*.swp
+*.swo
+.DS_Store
+
+# Локальные секреты
+.env
+.env.*
+!.env.example
+*.secret
+secrets/
+```

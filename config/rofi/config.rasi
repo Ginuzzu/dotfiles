@@ -1,0 +1,16 @@
+
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    display-drun: "Apps";
+    display-run: "Run";
+    display-window: "Windows";
+    drun-display-format: "{name}";
+    matching: "fuzzy";
+    hover-select: false;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+    terminal: "kitty";
+}
+
+@theme "~/.config/rofi/yuki.rasi"
